@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDICARE - 환자 중심의 맞춤 진료</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 상단 바 -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-info">
+                        <div class="header-info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>02-123-4567</span>
+                        </div>
+                        <div class="header-info-item">
+                            <i class="far fa-envelope"></i>
+                            <span>info@hospital.com</span>
+                        </div>
+                        <div class="header-info-item">
+                            <i class="far fa-clock"></i>
+                            <span>월-금: 8:00 - 20:00</span>
+                        </div>
+                    </div>
+                    <div class="header-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <span>MEDI</span>CARE
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">홈</a></li>
+                    <li><a href="#about">병원소개</a></li>
+                    <li><a href="#departments">진료과목</a></li>
+                    <li><a href="#doctors">의료진</a></li>
+                    <li><a href="#services">서비스</a></li>
+                    <li><a href="#gallery">갤러리</a></li>
+                    <li><a href="#blog">소식</a></li>
+                    <li><a href="#contact">연락처</a></li>
+                </ul>
+                
+                <div class="appointment-btn">
+                    <a href="#appointment" class="btn btn-primary">진료예약</a>
+                </div>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 메인 슬라이더 -->
+    <section id="home" class="hero-slider">
+        <div class="hero-carousel">
+            <div class="hero-carousel-track">
+                <div class="hero-carousel-item" data-subtitle="당신의 건강을 위한 최고의 선택" data-title="전문 의료진과 함께하는<br>최상의 의료 서비스" data-desc="최신 장비와 전문 의료진이 환자 여러분의 건강을 책임집니다." style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="정확한 진단, 빠른 치료" data-title="믿을 수 있는<br>첨단 의료 시스템" data-desc="정밀 검사부터 치료까지 체계적으로 안내합니다." style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8a25d1d?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="편안한 진료 환경" data-title="환자 중심의<br>맞춤 진료" data-desc="개인별 상태에 맞춘 진료 계획을 제공합니다." style="background-image: url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="안심할 수 있는 케어" data-title="예약부터 진료까지<br>원스톱 서비스" data-desc="온라인 예약과 빠른 접수로 기다림을 줄였습니다." style="background-image: url('https://images.unsplash.com/photo-1582719478185-2b5d7f2f1a3a?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="정성 어린 상담" data-title="따뜻한 마음으로<br>함께합니다" data-desc="언제나 친절하고 꼼꼼하게 안내해드립니다." style="background-image: url('https://images.unsplash.com/photo-1579684453423-f84349ef60b0?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="전문 클리닉 운영" data-title="통증·재활·수술<br>전문 진료" data-desc="다양한 클리닉 프로그램으로 빠른 회복을 돕습니다." style="background-image: url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="가까운 곳에서" data-title="지역 밀착형<br>의료 서비스" data-desc="늘 곁에서 건강을 책임지겠습니다." style="background-image: url('https://images.unsplash.com/photo-1581595219315-a187dd40c322?auto=format&fit=crop&w=1200&q=80');"></div>
+                <div class="hero-carousel-item" data-subtitle="건강한 일상으로" data-title="체계적인 재활과<br>꾸준한 관리" data-desc="진료 이후 관리까지 함께합니다." style="background-image: url('https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1200&q=80');"></div>
+            </div>
+            <button class="hero-nav-btn hero-nav-left" aria-label="왼쪽으로 이동"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-nav-btn hero-nav-right" aria-label="오른쪽으로 이동"><i class="fas fa-chevron-right"></i></button>
+            <div class="container">
+                <div class="slide-content">
+                    <span class="subtitle">당신의 건강을 위한 최고의 선택</span>
+                    <h1>전문 의료진과 함께하는<br>최상의 의료 서비스</h1>
+                    <p>최신 장비와 전문 의료진이 환자 여러분의 건강을 책임집니다.</p>
+                    <div class="slide-btns">
+                        <a href="#appointment" class="btn btn-primary">진료 예약하기</a>
+                        <a href="#departments" class="btn btn-outline">진료과목 보기</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 주요 서비스 -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3>전문 의료진</h3>
+                <p>경험 많은 전문의가 최상의 진료를 제공합니다.</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <h3>온라인 예약</h3>
+                <p>편리하게 진료 예약을 하실 수 있습니다.</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-ambulance"></i>
+                </div>
+                <h3>응급실 운영</h3>
+                <p>24시간 응급실이 상시 운영 중입니다.</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-parking"></i>
+                </div>
+                <h3>주차 가능</h3>
+                <p>편리한 주차 공간을 마련해 두었습니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 병원소개 섹션 -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">우리 병원을 소개합니다</span>
+                <h2>믿을 수 있는 의료 서비스</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>환자 중심의 맞춤 진료</h3>
+                    <p>저희 병원은 최신 의료 장비와 경험 많은 전문의들이 함께하여 최상의 진료 서비스를 제공하고 있습니다. 환자 한 분 한 분의 소중한 건강을 위해 최선을 다하겠습니다.</p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check"></i> 최신 의료 장비 구비</li>
+                        <li><i class="fas fa-check"></i> 경험 많은 전문의 상주</li>
+                        <li><i class="fas fa-check"></i> 친절하고 꼼꼼한 상담</li>
+                        <li><i class="fas fa-check"></i> 편안한 진료 환경</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">더 알아보기</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1504439904031-93ded59f998a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="병원 내부 시설">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 진료과목 섹션 -->
+    <section id="departments" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">전문 진료 과목</span>
+                <h2>다양한 진료 서비스</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="departments-grid">
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>심장내과</h3>
+                    <p>심혈관 질환의 진단과 치료를 위한 전문적인 진료를 제공합니다.</p>
+                    <a href="#" class="read-more">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>신경과</h3>
+                    <p>뇌졸중, 치매, 파킨슨병 등 신경계 질환을 진단하고 치료합니다.</p>
+                    <a href="#" class="read-more">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h3>정형외과</h3>
+                    <p>관절, 척추, 골절 등 근골격계 질환의 치료를 담당합니다.</p>
+                    <a href="#" class="read-more">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>소아과</h3>
+                    <p>영유아부터 청소년까지 아이들의 건강을 책임집니다.</p>
+                    <a href="#" class="read-more">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline-primary">모든 진료과목 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 의료진 섹션 -->
+    <section id="doctors" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">우리의 전문가들</span>
+                <h2>의료진 소개</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="doctors-scroll-container">
+                <div class="doctors-scroll">
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="의사 프로필">
+                        </div>
+                        <div class="doctor-info">
+                            <h3>김민수 원장</h3>
+                            <p>심장내과 전문의</p>
+                            <p>의학박사, 순환기내과 전문의</p>
+                        </div>
+                        <div class="doctor-popup">
+                            <div class="popup-content">
+                                <h3>전문 분야</h3>
+                                <ul>
+                                    <li>심장질환 진단 및 치료</li>
+                                    <li>고혈압 관리</li>
+                                    <li>부정맥 클리닉</li>
+                                </ul>
+                                <h3>주요 경력</h3>
+                                <ul>
+                                    <li>서울대학교병원 심장내과 전공의</li>
+                                    <li>삼성서울병원 심장센터 전임의</li>
+                                    <li>대한심장학회 정회원</li>
+                                    <li>미국심장학회 정회원</li>
+                                </ul>
+                                <h3>학력</h3>
+                                <ul>
+                                    <li>서울대학교 의과대학 졸업</li>
+                                    <li>서울대학교 대학원 의학박사</li>
+                                    <li>하버드의대 연수</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="의사 프로필">
+                        </div>
+                        <div class="doctor-info">
+                            <h3>이지은 원장</h3>
+                            <p>신경과 전문의</p>
+                            <p>의학박사, 신경과 전문의</p>
+                        </div>
+                        <div class="doctor-popup">
+                            <div class="popup-content">
+                                <h3>전문 분야</h3>
+                                <ul>
+                                    <li>뇌졸중 진단 및 치료</li>
+                                    <li>두통 클리닉</li>
+                                    <li>치매 예방 및 관리</li>
+                                </ul>
+                                <h3>주요 경력</h3>
+                                <ul>
+                                    <li>연세대학교병원 신경과 전공의</li>
+                                    <li>세브란스병원 신경과 전임의</li>
+                                    <li>대한신경과학회 정회원</li>
+                                    <li>대한두통학회 정회원</li>
+                                </ul>
+                                <h3>학력</h3>
+                                <ul>
+                                    <li>연세대학교 의과대학 졸업</li>
+                                    <li>연세대학교 대학원 의학박사</li>
+                                    <li>존스홉킨스의대 연수</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="의사 프로필">
+                        </div>
+                        <div class="doctor-info">
+                            <h3>박준호 원장</h3>
+                            <p>정형외과 전문의</p>
+                            <p>의학박사, 정형외과 전문의</p>
+                        </div>
+                        <div class="doctor-popup">
+                            <div class="popup-content">
+                                <h3>전문 분야</h3>
+                                <ul>
+                                    <li>관절경 수술</li>
+                                    <li>인공관절 치환술</li>
+                                    <li>스포츠 의학</li>
+                                </ul>
+                                <h3>주요 경력</h3>
+                                <ul>
+                                    <li>가톨릭대학교병원 정형외과 전공의</li>
+                                    <li>아산병원 정형외과 전임의</li>
+                                    <li>대한정형외과학회 정회원</li>
+                                    <li>대한관절경학회 정회원</li>
+                                </ul>
+                                <h3>학력</h3>
+                                <ul>
+                                    <li>가톨릭대학교 의과대학 졸업</li>
+                                    <li>가톨릭대학교 대학원 의학박사</li>
+                                    <li>메이오클리닉 연수</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="의사 프로필">
+                        </div>
+                        <div class="doctor-info">
+                            <h3>최유나 원장</h3>
+                            <p>산부인과 전문의</p>
+                            <p>의학박사, 산부인과 전문의</p>
+                        </div>
+                        <div class="doctor-popup">
+                            <div class="popup-content">
+                                <h3>전문 분야</h3>
+                                <ul>
+                                    <li>산전 진료 및 관리</li>
+                                    <li>부인과 초음파 검사</li>
+                                    <li>갱년기 클리닉</li>
+                                </ul>
+                                <h3>주요 경력</h3>
+                                <ul>
+                                    <li>서울아산병원 산부인과 전공의</li>
+                                    <li>삼성서울병원 산부인과 전임의</li>
+                                    <li>대한산부인과학회 정회원</li>
+                                    <li>대한산부인과초음파학회 정회원</li>
+                                </ul>
+                                <h3>학력</h3>
+                                <ul>
+                                    <li>울산대학교 의과대학 졸업</li>
+                                    <li>울산대학교 대학원 의학박사</li>
+                                    <li>존스홉킨스의대 연수</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="의사 프로필">
+                        </div>
+                        <div class="doctor-info">
+                            <h3>정태영 원장</h3>
+                            <p>피부과 전문의</p>
+                            <p>의학박사, 피부과 전문의</p>
+                        </div>
+                        <div class="doctor-popup">
+                            <div class="popup-content">
+                                <h3>전문 분야</h3>
+                                <ul>
+                                    <li>여드름 치료</li>
+                                    <li>기미, 잡티 치료</li>
+                                    <li>레이저 치료</li>
+                                </ul>
+                                <h3>주요 경력</h3>
+                                <ul>
+                                    <li>연세대학교병원 피부과 전공의</li>
+                                    <li>세브란스병원 피부과 전임의</li>
+                                    <li>대한피부과학회 정회원</li>
+                                    <li>대한미용피부레이저학회 정회원</li>
+                                </ul>
+                                <h3>학력</h3>
+                                <ul>
+                                    <li>연세대학교 의과대학 졸업</li>
+                                    <li>연세대학교 대학원 의학박사</li>
+                                    <li>하버드의대 피부과 연수</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="의사 프로필">
+                        </div>
+                        <div class="doctor-info">
+                            <h3>한수빈 원장</h3>
+                            <p>소아청소년과 전문의</p>
+                            <p>의학박사, 소아청소년과 전문의</p>
+                        </div>
+                        <div class="doctor-popup">
+                            <div class="popup-content">
+                                <h3>전문 분야</h3>
+                                <ul>
+                                    <li>신생아 건강 진단</li>
+                                    <li>성장발달 평가 및 상담</li>
+                                    <li>소아 알레르기 질환</li>
+                                </ul>
+                                <h3>주요 경력</h3>
+                                <ul>
+                                    <li>서울대학교병원 소아청소년과 전공의</li>
+                                    <li>서울아산병원 소아청소년과 전임의</li>
+                                    <li>대한소아과학회 정회원</li>
+                                    <li>대한소아알레르기호흡기학회 정회원</li>
+                                </ul>
+                                <h3>학력</h3>
+                                <ul>
+                                    <li>서울대학교 의과대학 졸업</li>
+                                    <li>서울대학교 대학원 의학박사</li>
+                                    <li>보스턴어린이병원 연수</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="scroll-btn left"><i class="fas fa-chevron-left"></i></button>
+                <button class="scroll-btn right"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 갤러리 섹션 -->
+    <section id="gallery" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">병원 갤러리</span>
+                <h2>병원 시설 및 환경</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8a25d1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="병원 로비">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>현대적인 로비</h3>
+                            <p>편안하고 쾌적한 대기 공간</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="진료실">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>청결한 진료실</h3>
+                            <p>위생적인 진료 환경</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="수술실">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>첨단 수술실</h3>
+                            <p>최신 장비를 갖춘 수술실</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1576091160501-cbe980ec3a0f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="회의실">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>전문가</h3>
+                            <p>철저한 사례 검토</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락처 섹션 -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">문의하기</span>
+                <h2>진료 상담 및 예약</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>연락처 정보</h3>
+                    <p>궁금한 점이 있으시면 언제든지 문의해 주세요. 친절히 안내해 드리겠습니다.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>주소</h4>
+                                <p>서울시 강남구 테헤란로 123 메디컬센터 5층</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>전화번호</h4>
+                                <p>02-123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="far fa-envelope"></i>
+                            <div>
+                                <h4>이메일</h4>
+                                <p>info@medicare.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="far fa-clock"></i>
+                            <div>
+                                <h4>진료 시간</h4>
+                                <p>월-금: 오전 9시 - 오후 6시<br>토: 오전 9시 - 오후 1시<br>일요일 휴진</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>문의하기</h3>
+                    <form id="appointment-form" class="appointment-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="이름" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="이메일" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="전화번호" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="" disabled selected>진료과목 선택</option>
+                                <option value="cardiology">심장내과</option>
+                                <option value="neurology">신경과</option>
+                                <option value="orthopedics">정형외과</option>
+                                <option value="pediatrics">소아과</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="상담 내용을 입력해주세요" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">예약 신청하기</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <!-- 예약 섹션 -->
+    <section id="appointment" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">온라인 예약</span>
+                <h2>진료 예약하기</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="appointment-container">
+                <div class="appointment-form">
+                    <form id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" class="form-control" placeholder="이름" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" class="form-control" placeholder="전화번호" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="이메일">
+                            </div>
+                            <div class="form-group">
+                                <select class="form-control" required>
+                                    <option value="" disabled selected>진료과목 선택</option>
+                                    <option>내과</option>
+                                    <option>외과</option>
+                                    <option>소아과</option>
+                                    <option>이비인후과</option>
+                                    <option>정형외과</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" placeholder="증상 또는 요청사항을 적어주세요"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">예약 신청하기</button>
+                    </form>
+                </div>
+                <div class="appointment-info">
+                    <h3>진료 시간 안내</h3>
+                    <ul class="working-hours">
+                        <li>
+                            <span>월요일 - 금요일</span>
+                            <span>08:00 - 20:00</span>
+                        </li>
+                        <li>
+                            <span>토요일</span>
+                            <span>09:00 - 15:00</span>
+                        </li>
+                        <li>
+                            <span>일요일</span>
+                            <span>휴진</span>
+                        </li>
+                        <li>
+                            <span>점심시간</span>
+                            <span>12:30 - 14:00</span>
+                        </li>
+                    </ul>
+                    <div class="emergency-contact">
+                        <h4>응급실</h4>
+                        <p><i class="fas fa-phone"></i> 02-123-4567</p>
+                        <p>24시간 응급실 운영</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>MEDICARE</h3>
+                    <p>환자 중심의 맞춤 진료로 지역사회 건강을 책임지는 병원입니다.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>빠른 링크</h3>
+                    <ul>
+                        <li><a href="#home">홈</a></li>
+                        <li><a href="#about">병원소개</a></li>
+                        <li><a href="#departments">진료과목</a></li>
+                        <li><a href="#doctors">의료진</a></li>
+                        <li><a href="#gallery">갤러리</a></li>
+                        <li><a href="#contact">연락처</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3>진료 서비스</h3>
+                    <ul>
+                        <li><a href="#">심장내과</a></li>
+                        <li><a href="#">신경과</a></li>
+                        <li><a href="#">정형외과</a></li>
+                        <li><a href="#">소아과</a></li>
+                        <li><a href="#">내과</a></li>
+                        <li><a href="#">응급의학과</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>뉴스레터 구독</h3>
+                    <p>건강 정보와 이벤트 소식을 받아보세요.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="이메일 주소" required>
+                        <button type="submit" class="btn btn-primary">구독하기</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MEDICARE. All Rights Reserved.</p>
+                <div class="footer-menu">
+                    <a href="#">개인정보처리방침</a>
+                    <a href="#">이용약관</a>
+                    <a href="#">사이트맵</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
